@@ -1,0 +1,15 @@
+services:
+  contentfactory:
+    build: .
+    container_name: contentfactory
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DATA_DIR: /data
+    ports:
+      - "8000:8000"
+    volumes:
+      - contentfactory_data:/data
+
+volumes:
+  contentfactory_data:

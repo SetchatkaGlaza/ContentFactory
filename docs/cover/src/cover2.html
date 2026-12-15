@@ -1,0 +1,29 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.fact{position:absolute;width:300px;padding:16px 18px;border-radius:16px;background:#fffaf1;box-shadow:0 18px 44px rgba(70,48,28,.2),0 0 0 1px rgba(31,26,22,.07);font-size:14px;line-height:1.5;color:#5b5047}
+.fact h4{font-size:15px;color:#1f1a16;margin-bottom:6px;display:flex;justify-content:space-between;align-items:center}
+.fact h4 span{font-size:11px;font-weight:600;background:#efe6d6;color:#6b5e52;padding:3px 9px;border-radius:99px}
+.fact mark{white-space:nowrap;background:rgba(47,107,79,.16);color:#1f4d38;border-radius:4px;padding:0 3px;font-weight:600}
+.bad{position:absolute;width:300px;padding:16px 18px;border-radius:16px;background:#fff4ef;border:1.5px dashed #c96a4a;font-size:14px;line-height:1.5;color:#5b5047;box-shadow:0 18px 40px rgba(150,60,30,.14)}
+.bad h4{font-size:13px;color:#a33f1d;letter-spacing:.06em;margin-bottom:8px;display:flex;gap:8px;align-items:center}
+.bad s{color:#a33f1d;text-decoration-thickness:2px}
+.bad .x{width:22px;height:22px;border-radius:50%;background:#c4532f;display:grid;place-items:center}
+.ok{display:flex;gap:8px;align-items:center;margin-top:10px;font-size:12.5px;color:#2f6b4f;font-weight:600}
+</style></head><body>
+<div class="bg"></div><div class="lines"></div>
+<div class="left">
+  <div class="logo"><i>Cf</i>ContentFactory</div>
+  <div class="tag"><b></b>ПРОВЕРКА ФАКТОВ ПЕРЕД ПУБЛИКАЦИЕЙ</div>
+  <h1>Ни одной <em>выдуманной</em> цифры в текстах</h1>
+  <p class="sub">Цены, сроки, адреса и скидки AI берёт только из базы фактов компании. Каждая цифра сверяется, и текст с придуманной скидкой не уйдёт в публикацию.</p>
+  <div class="stats">
+    <div class="stat"><b>11</b><span>проверок материала</span></div>
+    <div class="stat"><b>34 факта</b><span>в базе демо-бренда</span></div>
+  </div>
+</div>
+<div class="foot" style="font-size:15px">Работает с OpenAI, YandexGPT, GigaChat или вовсе без ключа</div>
+<div class="card" style="left:610px;top:76px;width:384px"><img src="quality.png"></div>
+<div class="fact" style="left:872px;top:176px"><h4>Доставка <span>Условия</span></h4>По Вологде бесплатно при заказе от <mark>1 500 ₽</mark>, по России СДЭК и Почтой, обычно за <mark>2–5 дней</mark>.
+<div class="ok"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2f6b4f" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg>в 22 материалах</div></div>
+<div class="bad" style="left:850px;top:500px"><h4><span class="x"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="4"><path d="M6 6l12 12M18 6 6 18"/></svg></span>ОТКЛОНЕНО ПРОВЕРКОЙ</h4>«Только сегодня <s>скидка 77%</s> на всё зерно»<div style="margin-top:8px;font-size:12.5px;color:#a33f1d">Цифры 77 нет в базе фактов</div></div>
+</body></html>
